@@ -12,7 +12,7 @@ stage('Get nginx sources'){
 }
 
 stage('Build'){
-    node("build-docker"){
+    node("docker"){
         docker.image('centos:7').inside("--user root"){
             clearContentUnix()
         }
